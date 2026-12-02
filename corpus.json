@@ -1,0 +1,21 @@
+{
+ "corpus": "br/sao-paulo/sao-paulo/acts",
+ "path": "brazil/sao-paulo/sao-paulo/acts",
+ "acts": 1756,
+ "future_branch": "futuro",
+ "publisher": "Prefeitura do Município de São Paulo, Portal da Legislação Municipal (CADLEM)",
+ "name": "São Paulo (city)",
+ "code": "BR-SP-SAO-PAULO",
+ "language": "pt",
+ "coverage": "1756 acts, 1757 dated versions from 2018-01-03 to 2026-10-27",
+ "history": "in-force",
+ "history_from": "2018-01-03",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Prefeitura do Município de São Paulo, Portal da Legislação Municipal (CADLEM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
