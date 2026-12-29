@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `lei-organica/` | Lei Orgânica do Município de São Paulo (1990) | 1 |
+| `constitution/lei-organica/` | Lei Orgânica do Município de São Paulo (1990) | 1 |
 | `lei-<year>-<number>/` | the municipal Leis the portal does not list as wholly revoked | 1 each |
 
 **Partial, and growing:** the Leis are added year by year, newest first, as the portal's pages are read; the history may still gain earlier commits. An act the portal shows no alteration for is given **as enacted**, credited to the act itself. An altered act (the Lei Orgânica included) is given **only as its text in force**, credited to the portal as the oldest version available: the wordings in between are not reconstructed, so no earlier version is shown rather than a wrong one. State law is in [brazil-sao-paulo-law](https://github.com/lexifina/brazil-sao-paulo-law); federal law in [brazil-law](https://github.com/lexifina/brazil-law).

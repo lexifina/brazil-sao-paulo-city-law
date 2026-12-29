@@ -15,7 +15,7 @@
  "record_note": "Publisher: Prefeitura do Município de São Paulo, Portal da Legislação Municipal (CADLEM).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
  }
 }
